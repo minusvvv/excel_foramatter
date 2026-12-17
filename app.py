@@ -316,7 +316,7 @@ if uploaded_file is not None:
 
                     verify_output(
                         csv_bytes,
-                        output_df,
+                        df,
                         selected_cols
                     )
 
