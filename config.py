@@ -75,5 +75,3 @@ REQUIRED_COLS = [
     "Relieving Date as Per Notice"
 ]
 
-
-print(len(REQUIRED_COLS))
