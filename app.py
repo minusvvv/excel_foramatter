@@ -84,7 +84,7 @@ st.write(
 # -----------------------------------
 
 uploaded_file = st.file_uploader(
-    "Upload Employee Excel File",
+    "Upload Employee Dataset",
     type=["csv", "xlsx", "xls"]
 )
 
