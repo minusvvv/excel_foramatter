@@ -1,0 +1,26 @@
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Local datasets
+*.csv
+*.xlsx
+*.xls
+
+# IDE files
+.vscode/
+.idea/
+

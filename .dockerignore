@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.git/
+.ipynb_checkpoints/
+*.xlsx
+*.xls
+*.csv
+*.ipynb
