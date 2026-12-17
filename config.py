@@ -74,7 +74,4 @@ REQUIRED_COLS = [
     "PensionApplicable",
     "Relieving Date as Per Notice"
 ]
-<<<<<<< HEAD
 
-=======
->>>>>>> 15adc051268228268a724642e4c07c0013608ad8
